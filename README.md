@@ -22,8 +22,8 @@ Cut and arrange clips, clean up the sound, add music and effects, caption every 
 
 <br /><br />
 
-<a href="https://www.youtube.com/watch?v=m36a8vHzkaY"><img src="docs/readme/tutorial-video.jpg" alt="Play the CapMitra Edit tutorial on YouTube (3:39)" width="720" /></a><br />
-<a href="https://www.youtube.com/watch?v=m36a8vHzkaY"><b>Watch the full tutorial on YouTube (3:39)</b></a>
+<a href="https://www.youtube.com/watch?v=bRmYg18UJM0"><img src="docs/readme/tutorial-video.jpg" alt="Play the CapMitra Edit tutorial on YouTube (3:39)" width="720" /></a><br />
+<a href="https://www.youtube.com/watch?v=bRmYg18UJM0"><b>Watch the full tutorial on YouTube (3:39)</b></a>
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-080808?style=for-the-badge&logo=nextdotjs&logoColor=D6FF36)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-080808?style=for-the-badge&logo=typescript&logoColor=D6FF36)
